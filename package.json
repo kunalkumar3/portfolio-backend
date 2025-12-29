@@ -1,0 +1,17 @@
+{
+  "name": "mern-stack-pro-portfolio-backend",
+  "version": "1.0.0",
+  "description": "Backend API for MERN Stack Portfolio",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["mern", "backend", "api"],
+  "author": "Kunal Kumar",
+  "license": "ISC",
+  "dependencies": {},
+  "devDependencies": {}
+}
+
