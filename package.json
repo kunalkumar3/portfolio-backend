@@ -8,10 +8,16 @@
     "start": "node server.js",
     "dev": "node --watch server.js"
   },
-  "keywords": ["mern", "backend", "api"],
+  "keywords": [
+    "mern",
+    "backend",
+    "api"
+  ],
   "author": "Kunal Kumar",
   "license": "ISC",
-  "dependencies": {},
-  "devDependencies": {}
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "mongoose": "^9.1.0"
+  }
 }
-
